@@ -1,4 +1,4 @@
-# Buscarancho — 2026-12-08 19:11
+# Buscarancho — 2026-12-09 22:14
 
 
 ## Portales
@@ -12,7 +12,7 @@
 - ✅ iCasas: 113 encontrados, 3 cumplen
 - ✅ Lepore: 0 encontrados, 0 cumplen
 - ❌ MercadoLibre: inmuebles.mercadolibre.com.ar respondió 200 (bloqueo anti-bot)
-- ✅ Mudafy: 180 encontrados, 3 cumplen
+- ✅ Mudafy: 181 encontrados, 3 cumplen
 - ❌ RE/MAX: api-ar.redremax.com respondió 403 (bloqueo anti-bot)
-- ✅ Tizado: 120 encontrados, 0 cumplen
+- ✅ Tizado: 119 encontrados, 0 cumplen
 - ✅ Toribio Achával: 1 encontrados, 0 cumplen
