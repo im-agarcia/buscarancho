@@ -1,14 +1,14 @@
-# Buscarancho — 2026-12-11 01:04
+# Buscarancho — 2026-12-12 00:55
 
 
 ## Portales
 
 23 avisos activos que cumplen el filtro.
 
-- ❌ Argenprop: www.argenprop.com respondió 202 (bloqueo anti-bot)
+- ❌ Argenprop: www.argenprop.com respondió 405 (bloqueo anti-bot)
 - ❌ BuscadorProp: www.buscadorprop.com.ar respondió 403 (bloqueo anti-bot)
 - ❌ Cabaprop: TypeError: string indices must be integers, not 'str'
-- ✅ Century 21: 241 encontrados, 0 cumplen
+- ✅ Century 21: 242 encontrados, 0 cumplen
 - ✅ iCasas: 110 encontrados, 3 cumplen
 - ✅ Lepore: 0 encontrados, 0 cumplen
 - ❌ MercadoLibre: inmuebles.mercadolibre.com.ar respondió 200 (bloqueo anti-bot)
