@@ -1,4 +1,4 @@
-# Buscarancho — 2026-12-12 00:55
+# Buscarancho — 2026-12-12 23:31
 
 
 ## Portales
@@ -9,10 +9,10 @@
 - ❌ BuscadorProp: www.buscadorprop.com.ar respondió 403 (bloqueo anti-bot)
 - ❌ Cabaprop: TypeError: string indices must be integers, not 'str'
 - ✅ Century 21: 242 encontrados, 0 cumplen
-- ✅ iCasas: 110 encontrados, 3 cumplen
+- ✅ iCasas: 109 encontrados, 3 cumplen
 - ✅ Lepore: 0 encontrados, 0 cumplen
 - ❌ MercadoLibre: inmuebles.mercadolibre.com.ar respondió 200 (bloqueo anti-bot)
-- ✅ Mudafy: 177 encontrados, 3 cumplen
+- ✅ Mudafy: 179 encontrados, 3 cumplen
 - ❌ RE/MAX: api-ar.redremax.com respondió 403 (bloqueo anti-bot)
 - ✅ Tizado: 118 encontrados, 0 cumplen
 - ✅ Toribio Achával: 1 encontrados, 0 cumplen
