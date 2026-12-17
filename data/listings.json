@@ -1760,7 +1760,7 @@
    "url": "https://www.icasas.com.ar/inmueble/da9-bad0-1c32521-2bac607f394b-359f"
   },
   "mercadolibre:MLA1699588497": {
-   "active": true,
+   "active": false,
    "address": "Av. Ricardo Balbín Al 2500",
    "area": 74,
    "balcony": true,
@@ -1775,7 +1775,7 @@
    "image": "https://http2.mlstatic.com/D_NQ_NP_680739-MLA107831368022_032026-O.jpg",
    "last_seen": "2026-11-10 21:58",
    "location": "Av. Ricardo Balbín Al 2500, Belgrano, Capital Federal",
-   "misses": 2,
+   "misses": 3,
    "price": 199900,
    "price_history": [
     {
@@ -1790,7 +1790,7 @@
    "url": "https://departamento.mercadolibre.com.ar/MLA-1699588497-departamento-4-ambientes-cochera-balcon-belgrano-_JM"
   },
   "mercadolibre:MLA1717428151": {
-   "active": true,
+   "active": false,
    "address": "Piso 2°a/frente",
    "area": 82,
    "balcony": true,
@@ -1805,7 +1805,7 @@
    "image": "https://http2.mlstatic.com/D_NQ_NP_679663-MLA108512463456_032026-O.jpg",
    "last_seen": "2026-11-10 21:58",
    "location": "Piso 2°a/frente, Belgrano, Capital Federal",
-   "misses": 2,
+   "misses": 3,
    "price": 195000,
    "price_history": [
     {
@@ -1820,7 +1820,7 @@
    "url": "https://departamento.mercadolibre.com.ar/MLA-1717428151-alquiler-o-venta-departamento-belgrano-_JM"
   },
   "mercadolibre:MLA1753594067": {
-   "active": true,
+   "active": false,
    "address": "Superí 1314",
    "area": 65,
    "balcony": true,
@@ -1835,7 +1835,7 @@
    "image": "https://http2.mlstatic.com/D_NQ_NP_932610-MLA109680604886_042026-O.jpg",
    "last_seen": "2026-11-10 21:58",
    "location": "Superí 1314, Belgrano R, Capital Federal",
-   "misses": 2,
+   "misses": 3,
    "price": 185000,
    "price_history": [
     {
@@ -1850,7 +1850,7 @@
    "url": "https://departamento.mercadolibre.com.ar/MLA-1753594067-4-amb-al-frente-con-balcon-y-espacio-guardacoche-_JM"
   },
   "mercadolibre:MLA1795031199": {
-   "active": true,
+   "active": false,
    "address": "Amenábar Al 3200",
    "area": 94,
    "balcony": true,
@@ -1865,7 +1865,7 @@
    "image": "https://http2.mlstatic.com/D_NQ_NP_858335-MLA110936035174_052026-O.jpg",
    "last_seen": "2026-11-10 21:58",
    "location": "Amenábar Al 3200, Núñez, Capital Federal",
-   "misses": 2,
+   "misses": 3,
    "price": 199000,
    "price_history": [
     {
@@ -1910,7 +1910,7 @@
    "url": "https://departamento.mercadolibre.com.ar/MLA-2041551361-departamento-4-ambientes-con-dependencia-cochera-y-baulera-en-belgrano-_JM"
   },
   "mercadolibre:MLA2072845103": {
-   "active": true,
+   "active": false,
    "address": "BLANCO ENCALADA 3600",
    "area": 74,
    "balcony": true,
@@ -1925,7 +1925,7 @@
    "image": "https://http2.mlstatic.com/D_NQ_NP_790059-MLA117367527480_102026-O.jpg",
    "last_seen": "2026-11-10 21:58",
    "location": "BLANCO ENCALADA 3600, Belgrano, Capital Federal",
-   "misses": 2,
+   "misses": 3,
    "price": 170000,
    "price_history": [
     {
@@ -1940,7 +1940,7 @@
    "url": "https://departamento.mercadolibre.com.ar/MLA-2072845103-departamento-de-4-ambientes-en-venta-en-belgrano-_JM"
   },
   "mercadolibre:MLA2076569545": {
-   "active": true,
+   "active": false,
    "address": "Campos Salles 2100",
    "area": 67,
    "balcony": true,
@@ -1955,7 +1955,7 @@
    "image": "https://http2.mlstatic.com/D_NQ_NP_733519-MLA117575174163_092026-O.jpg",
    "last_seen": "2026-11-10 21:58",
    "location": "Campos Salles 2100, Núñez, Capital Federal",
-   "misses": 2,
+   "misses": 3,
    "price": 195000,
    "price_history": [
     {
@@ -1974,7 +1974,7 @@
    "url": "https://departamento.mercadolibre.com.ar/MLA-2076569545-venta-departamento-nunez-4-amb-balcon-cochera-luz-_JM"
   },
   "mercadolibre:MLA2104951931": {
-   "active": true,
+   "active": false,
    "address": "LA PAMPA Al 2000. Entre Arcos Y O'higgins",
    "area": 65,
    "balcony": true,
@@ -1989,7 +1989,7 @@
    "image": "https://http2.mlstatic.com/D_NQ_NP_776192-MLA113063221666_072026-O.jpg",
    "last_seen": "2026-11-10 21:58",
    "location": "LA PAMPA Al 2000. Entre Arcos Y O'higgins, Belgrano, Capital Federal",
-   "misses": 2,
+   "misses": 3,
    "price": 197000,
    "price_history": [
     {
@@ -2094,7 +2094,7 @@
    "url": "https://departamento.mercadolibre.com.ar/MLA-2236728305-departamento-en-venta-en-nunez-capital-federal-buenos-aires-_JM"
   },
   "mercadolibre:MLA2240254223": {
-   "active": true,
+   "active": false,
    "address": "Arcos 3200",
    "area": 71,
    "balcony": true,
@@ -2109,7 +2109,7 @@
    "image": "https://http2.mlstatic.com/D_NQ_NP_981014-MLA118636557752_102026-O.jpg",
    "last_seen": "2026-11-10 21:58",
    "location": "Arcos 3200, Núñez, Capital Federal",
-   "misses": 2,
+   "misses": 3,
    "price": 165000,
    "price_history": [
     {
@@ -2124,7 +2124,7 @@
    "url": "https://departamento.mercadolibre.com.ar/MLA-2240254223-oportunidad-de-inversion-4-amb-en-nunez-con-cochera-movil-_JM"
   },
   "mercadolibre:MLA2243415397": {
-   "active": true,
+   "active": false,
    "address": "Ramallo  Al 1900",
    "area": 77,
    "balcony": true,
@@ -2139,7 +2139,7 @@
    "image": "https://http2.mlstatic.com/D_NQ_NP_962308-MLA118692931468_102026-O.jpg",
    "last_seen": "2026-11-10 21:58",
    "location": "Ramallo  Al 1900, Núñez, Capital Federal",
-   "misses": 2,
+   "misses": 3,
    "price": 200000,
    "price_history": [
     {
@@ -2154,7 +2154,7 @@
    "url": "https://departamento.mercadolibre.com.ar/MLA-2243415397-venta-departamento-4-ambientes-con-cochera-descubierta-en-nunez-_JM"
   },
   "mercadolibre:MLA2268859113": {
-   "active": true,
+   "active": false,
    "address": "BLANCO ENCALADA 3600",
    "area": 74,
    "balcony": true,
@@ -2169,7 +2169,7 @@
    "image": "https://http2.mlstatic.com/D_NQ_NP_986741-MLA120975404013_112026-O.jpg",
    "last_seen": "2026-11-10 21:58",
    "location": "BLANCO ENCALADA 3600, Belgrano, Capital Federal",
-   "misses": 2,
+   "misses": 3,
    "price": 170000,
    "price_history": [
     {
@@ -2214,7 +2214,7 @@
    "url": "https://departamento.mercadolibre.com.ar/MLA-3289180878-oppel-departamento-en-venta-belgrano-r-capital-federal-cod-12031-_JM"
   },
   "mercadolibre:MLA3941852108": {
-   "active": true,
+   "active": false,
    "address": "Amenabar Al 1500",
    "area": 93,
    "balcony": true,
@@ -2229,7 +2229,7 @@
    "image": "https://http2.mlstatic.com/D_NQ_NP_852864-MLA118749632264_102026-O.jpg",
    "last_seen": "2026-11-10 21:58",
    "location": "Amenabar Al 1500, Belgrano, Capital Federal",
-   "misses": 2,
+   "misses": 3,
    "price": 199000,
    "price_history": [
     {
@@ -2407,7 +2407,7 @@
    "garage": true,
    "id": "141335",
    "image": "https://kkevijpywsidvjgujztg.supabase.co/storage/v1/object/public/property-photos/AR/publications/21282430/photo_1796184023312488590_51680781_medium.webp",
-   "last_seen": "2026-12-16 17:07",
+   "last_seen": "2026-12-16 22:40",
    "location": "Nuñez, CABA",
    "misses": 0,
    "price": 160000,
@@ -2467,7 +2467,7 @@
    "garage": true,
    "id": "296082",
    "image": "https://kkevijpywsidvjgujztg.supabase.co/storage/v1/object/public/property-photos/AR/publications/21282429/photo_1796184024540895989_51680812_medium.webp",
-   "last_seen": "2026-12-16 17:07",
+   "last_seen": "2026-12-16 22:40",
    "location": "Nuñez, CABA",
    "misses": 0,
    "price": 160000,
@@ -2557,7 +2557,7 @@
    "garage": true,
    "id": "744006",
    "image": "https://kkevijpywsidvjgujztg.supabase.co/storage/v1/object/public/property-photos/AR/publications/21357135/photo_1797307279635676679_52902460_medium.webp",
-   "last_seen": "2026-12-16 17:07",
+   "last_seen": "2026-12-16 22:40",
    "location": "Belgrano C, Belgrano, CABA",
    "misses": 0,
    "price": 180000,
@@ -2587,7 +2587,7 @@
    "garage": true,
    "id": "893341",
    "image": "https://kkevijpywsidvjgujztg.supabase.co/storage/v1/object/public/property-photos/AR/publications/13749226/photo_1791580908312589146_41821091_medium.webp",
-   "last_seen": "2026-12-16 17:07",
+   "last_seen": "2026-12-16 22:40",
    "location": "Belgrano C, Belgrano, CABA",
    "misses": 0,
    "price": 193000,
