@@ -1,4 +1,4 @@
-# Buscarancho — 2026-12-20 12:55
+# Buscarancho — 2026-12-20 21:06
 
 
 ## Portales
@@ -11,7 +11,7 @@
 - ✅ Century 21: 236 encontrados, 0 cumplen
 - ❌ iCasas: www.icasas.com.ar respondió 401 (bloqueo anti-bot)
 - ✅ Lepore: 0 encontrados, 0 cumplen
-- ❌ MercadoLibre: inmuebles.mercadolibre.com.ar respondió 200 (bloqueo anti-bot)
+- ✅ MercadoLibre: 0 encontrados, 0 cumplen
 - ✅ Mudafy: 182 encontrados, 4 cumplen
 - ❌ RE/MAX: api-ar.redremax.com respondió 403 (bloqueo anti-bot)
 - ✅ Tizado: 115 encontrados, 0 cumplen
