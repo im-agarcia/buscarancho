@@ -1245,6 +1245,11 @@
    "bathrooms": 0,
    "garage": false
   },
+  "mudafy:104650": {
+   "balcony": true,
+   "bathrooms": 2,
+   "garage": true
+  },
   "mudafy:141335": {
    "balcony": true,
    "bathrooms": 2,
@@ -2393,6 +2398,36 @@
    "title": "Departamento En Nuñez. 3 Ambientes. Cochera Fija. Jardin Semi Cubierto. Luminoso. Categoría.",
    "url": "https://departamento.mercadolibre.com.ar/MLA-4103447126-departamento-en-nunez-3-ambientes-cochera-fija-jardin-semi-cubierto-luminoso-categoria-_JM"
   },
+  "mudafy:104650": {
+   "active": true,
+   "address": "Moldes 2000",
+   "area": 78,
+   "balcony": true,
+   "bathrooms": 2,
+   "bedrooms": 3,
+   "currency": "USD",
+   "description": "# VENTA | DEPARTAMENTO 4 AMBIENTES | BELGRANO · Características principales · - · Tipo de propiedad: · Departamento - · Ubicación: · Belgrano, CABA - · Superficie cubierta: · 76 m² - · Superficie total: · 78,08 m² - · Ambientes: · 4 - · Dormitorios: · 3…",
+   "expenses": "ARS 300.000",
+   "first_seen": "2026-12-22 14:49",
+   "garage": true,
+   "id": "104650",
+   "image": "https://kkevijpywsidvjgujztg.supabase.co/storage/v1/object/public/property-photos/AR/publications/21406963/photo_1797912060681719139_53545352_medium.webp",
+   "last_seen": "2026-12-22 14:49",
+   "location": "Belgrano C, Belgrano, CABA",
+   "misses": 0,
+   "price": 154999,
+   "price_history": [
+    {
+     "date": "2026-12-22 14:49",
+     "price": 154999
+    }
+   ],
+   "rooms": 4,
+   "sin_confirmar": [],
+   "source": "mudafy",
+   "title": "Departamento en venta · Belgrano C, Belgrano, CABA · Moldes 2000",
+   "url": "https://mudafy.com.ar/departamentos/moldes-2000-departamento-en-venta-104650"
+  },
   "mudafy:141335": {
    "active": true,
    "address": "MOLDES al 2900",
@@ -2407,7 +2442,7 @@
    "garage": true,
    "id": "141335",
    "image": "https://kkevijpywsidvjgujztg.supabase.co/storage/v1/object/public/property-photos/AR/publications/21282430/photo_1796184023312488590_51680781_medium.webp",
-   "last_seen": "2026-12-21 23:31",
+   "last_seen": "2026-12-22 14:49",
    "location": "Nuñez, CABA",
    "misses": 0,
    "price": 160000,
@@ -2467,7 +2502,7 @@
    "garage": true,
    "id": "296082",
    "image": "https://kkevijpywsidvjgujztg.supabase.co/storage/v1/object/public/property-photos/AR/publications/21282429/photo_1796184024540895989_51680812_medium.webp",
-   "last_seen": "2026-12-21 23:31",
+   "last_seen": "2026-12-22 14:49",
    "location": "Nuñez, CABA",
    "misses": 0,
    "price": 160000,
@@ -2557,7 +2592,7 @@
    "garage": true,
    "id": "744006",
    "image": "https://kkevijpywsidvjgujztg.supabase.co/storage/v1/object/public/property-photos/AR/publications/21357135/photo_1797307279635676679_52902460_medium.webp",
-   "last_seen": "2026-12-21 23:31",
+   "last_seen": "2026-12-22 14:49",
    "location": "Belgrano C, Belgrano, CABA",
    "misses": 0,
    "price": 180000,
@@ -2587,7 +2622,7 @@
    "garage": true,
    "id": "893341",
    "image": "https://kkevijpywsidvjgujztg.supabase.co/storage/v1/object/public/property-photos/AR/publications/13749226/photo_1791580908312589146_41821091_medium.webp",
-   "last_seen": "2026-12-21 23:31",
+   "last_seen": "2026-12-22 14:49",
    "location": "Belgrano C, Belgrano, CABA",
    "misses": 0,
    "price": 193000,
