@@ -1,4 +1,4 @@
-# Buscarancho — 2026-12-23 14:41
+# Buscarancho — 2026-12-23 22:05
 
 
 ## Portales
@@ -8,7 +8,7 @@
 - ❌ Argenprop: www.argenprop.com respondió 405 (bloqueo anti-bot)
 - ❌ BuscadorProp: www.buscadorprop.com.ar respondió 403 (bloqueo anti-bot)
 - ❌ Cabaprop: TypeError: string indices must be integers, not 'str'
-- ✅ Century 21: 239 encontrados, 0 cumplen
+- ✅ Century 21: 238 encontrados, 0 cumplen
 - ❌ iCasas: www.icasas.com.ar respondió 401 (bloqueo anti-bot)
 - ✅ Lepore: 0 encontrados, 0 cumplen
 - ❌ MercadoLibre: inmuebles.mercadolibre.com.ar respondió 200 (bloqueo anti-bot)
